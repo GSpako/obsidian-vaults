@@ -19,4 +19,5 @@ Notes taken from the git course and the differents commands
 - [[git stash]]
 - [[git rebase]]
 - [[git merge]]
+- [[git remote]]
   
