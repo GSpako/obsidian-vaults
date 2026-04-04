@@ -10,3 +10,4 @@ git tag [<reference to commit>]
 -  -m -> Adds a description
 - -a -> the tag itself
 - -d -> to mark the delete of a tag
+ 
