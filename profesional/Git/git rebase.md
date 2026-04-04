@@ -42,8 +42,8 @@ git rebase main
 Git toma los commits `D` y `E`, los “despega” de donde estaban y los vuelve a aplicar encima de `G`:
 ```bash  
 A---B---C---F---G main  
-             \  
-              D'---E' feature
+	             \  
+	              D'---E' feature
 ```
 Observa que aparecen `D'` y `E'` y no `D` y `E`.
 
