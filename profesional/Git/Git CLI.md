@@ -21,4 +21,5 @@ Notes taken from the git course and the differents commands
 - [[git merge]]
 - [[git remote]]
 - [[git fetch]]
+- [[git alias]]
   
