@@ -57,3 +57,22 @@ git merge feature
 significa:
 
 > “Quiero meter los cambios de `feature` dentro de `main`”.
+
+Estrategias de merge:
+
+fast forward: los cambios se han aplicado de forma automatica, ya que la rama a fusionar no ha tendo cambios desde que se actualizo la rama sobre la que fusionar.
+
+recursive, orth: When doing a merge with two branches with a common ancestor, it goes over all the changes in both branches, if the changes on the branches didnt chage the same file, all the changes are applied. Otherwise it would raise an exception.
+
+
+
+
+
+
+
+
+
+
+
+
+

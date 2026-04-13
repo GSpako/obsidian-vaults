@@ -10,7 +10,7 @@ Notes taken from the git course and the differents commands
 - [[git log]]
 - [[git reflog]]
 - [[git status]]
-- [[git config]]
+- [[git Config]]
 - [[git switch]]
 - [[git restore]]
 - [[git branch]]
@@ -20,4 +20,5 @@ Notes taken from the git course and the differents commands
 - [[git rebase]]
 - [[git merge]]
 - [[git remote]]
+- [[git fetch]]
   
