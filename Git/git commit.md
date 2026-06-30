@@ -8,11 +8,13 @@ git commit [options]
 
 ## Options
 
-| Flag | Description |
-|------|-------------|
-| `-m "<message>"` | Commit message; a second `-m` is treated as the body/description |
-| `-a` | Automatically stage all tracked modified files before committing |
-| `--amend -m "<message>"` | Rewrite the most recent commit message |
+| Flag                     | Description                                                      |
+| ------------------------ | ---------------------------------------------------------------- |
+| `-m "<message>"`         | Commit message; a second `-m` is treated as the body/description |
+| `-a`                     | Automatically stage all tracked modified files before committing |
+| `--amend -m "<message>"` | Rewrite the most recent commit message                           |
+| --no-edit                | Bypass the need to change the commit msg when using the --ammend |
+|                          |                                                                  |
 
 ## Examples
 

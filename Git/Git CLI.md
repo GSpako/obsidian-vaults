@@ -24,3 +24,4 @@ Notes and quick reference for Git commands.
 - [[git fetch]]
 - [[git Config]]
 - [[git alias]]
+- [[git push]]
