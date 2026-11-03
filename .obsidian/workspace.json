@@ -27,16 +27,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Git/git push.md",
+                "file": "Polars.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "git push"
+              "title": "Polars"
+            }
+          },
+          {
+            "id": "f3f10aaa996c5c09",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -56,7 +66,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Explorador de archivos"
@@ -162,7 +174,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-archive",
-              "title": "Todas las propiedades"
+              "title": "All properties"
             }
           },
           {
@@ -171,13 +183,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "INDEX.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de INDEX"
+              "title": "Esquema"
             }
           },
           {
@@ -186,12 +197,12 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-ghost",
+              "title": "git-view"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -210,16 +221,24 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1d09b0ed2b1e00e2",
+  "active": "0d2e7c8905870a09",
   "lastOpenFiles": [
     "Git/git switch.md",
-    "Git/git push.md",
+    "Git/git branch.md",
+    "Polars - Joins.md",
+    "Polars.md",
+    "Git/git tag.md",
+    "Git/git reset.md",
+    "Git/Gloassary.md",
+    "JewleryMaking/Ring Carving/Types of Wax.md",
+    "JewleryMaking/ChainSewingMaterials/Chain Mail Materials.md",
+    "Git/git reflog.md",
+    "Git/git remote.md",
     "Git/Git CLI.md",
+    "Git/git restore.md",
+    "Git/git push.md",
     "Git/git add.md",
     "Git/git commit.md",
-    "Git/git reset.md",
-    "Git/git restore.md",
-    "Git/git remote.md",
     "Git/git log.md",
     "Git/git init.md",
     "INDEX.md",
@@ -232,16 +251,8 @@
     "JewleryMaking/Owned Rings.md",
     "JewleryMaking/ChainSewingMaterials/Chain Mail Making.md",
     "Git/git show.md",
-    "Git/git reflog.md",
     "Git/git rebase.md",
     "Git/git merge.md",
-    "Git/Gloassary.md",
-    "Git/git tag.md",
-    "Git/git status.md",
-    "Git/git stash.md",
-    "Git/git fetch.md",
-    "Git/git Config.md",
-    "Git/git branch.md",
     "_templates/CLI Command.md.tmp.341934.0ce4629130d6",
     "_templates"
   ]

@@ -8,12 +8,12 @@ git remote [subcommand] [options]
 
 ## Subcommands
 
-| Subcommand | Description |
-|------------|-------------|
-| `add <name> <url>` | Register a new remote |
-| `-v` | List all remotes with their URLs |
-| `remove <name>` | Remove a remote |
-| `rename <old> <new>` | Rename a remote |
+| Subcommand           | Description                      |
+| -------------------- | -------------------------------- |
+| `add <name> <url>`   | Register a new remote            |
+| `-v`                 | List all remotes with their URLs |
+| `remove <name>`      | Remove a remote                  |
+| `rename <old> <new>` | Rename a remote                  |
 
 ## Examples
 

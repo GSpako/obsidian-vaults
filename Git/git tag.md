@@ -8,11 +8,11 @@ git tag [options] [<tag-name>] [<commit>]
 
 ## Options
 
-| Flag | Description |
-|------|-------------|
-| `-a <name>` | Create an annotated tag |
+| Flag             | Description                        |
+| ---------------- | ---------------------------------- |
+| `-a <name>`      | Create an annotated tag            |
 | `-m "<message>"` | Add a description (used with `-a`) |
-| `-d <name>` | Delete a tag |
+| `-d <name>`      | Delete a tag                       |
 
 ## Examples
 
