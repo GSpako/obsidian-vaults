@@ -39,10 +39,14 @@
             "id": "f3f10aaa996c5c09",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/graph.json",
+                "bFile": ".obsidian/graph.json",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: graph.json  (Working Tree)"
             }
           }
         ],
@@ -197,12 +201,12 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -221,14 +225,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0d2e7c8905870a09",
+  "active": "c2027214baddf910",
   "lastOpenFiles": [
+    "Git/git reset.md",
+    "Polars - Joins.md",
     "Git/git switch.md",
     "Git/git branch.md",
-    "Polars - Joins.md",
     "Polars.md",
     "Git/git tag.md",
-    "Git/git reset.md",
     "Git/Gloassary.md",
     "JewleryMaking/Ring Carving/Types of Wax.md",
     "JewleryMaking/ChainSewingMaterials/Chain Mail Materials.md",
